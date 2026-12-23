@@ -1,0 +1,65 @@
+name: Submit an AI model
+description: Suggest an AI model to add to the aimodels.sh awesome list.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to the **aimodels.sh** awesome list. Please fill in every required field. See CONTRIBUTING.md for the quality bar.
+  - type: input
+    id: name
+    attributes:
+      label: Model name
+      placeholder: "e.g. the official AI model name"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Model page, docs, or weights URL
+      description: Link to the provider's official model page, API docs, or model card.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Frontier & General-Purpose Models
+        - Reasoning Models
+        - Coding Models
+        - Open-Weight Models
+        - Video Models
+        - Image Models
+        - Audio Models
+        - Other (suggest a new category)
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: One factual sentence describing what it does. No marketing superlatives.
+    validations:
+      required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Badge URL (optional)
+      description: If you added the optional "Listed on aimodels.sh" badge, link the page where it appears so we can prioritise Verified status and fast-track review.
+      placeholder: https://github.com/your-org/your-repo#readme
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The URL is live and publicly accessible.
+          required: true
+        - label: I am the maintainer, or I am suggesting this AI model as a community member.
+          required: true
+        - label: This AI model is not already on the list.
+          required: true
