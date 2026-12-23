@@ -31,16 +31,16 @@ Prefer not to open a PR? Use the [submission form](https://github.com/aimodels-s
 The **Listed on aimodels.sh** badge is optional. If you maintain a listed model and add the badge to your README, docs, or website, we can confirm ownership, and your listing is prioritised for **Verified status** and **fast-track review**.
 
 <p>
-  <img src="badges/listed-light.svg" alt="Listed on aimodels.sh" width="139" height="38">
+  <img src="badges/listed-light.svg" alt="AIModels" width="139" height="38">
   &nbsp;&nbsp;
-  <img src="badges/listed-dark.svg" alt="Listed on aimodels.sh (dark)" width="139" height="38">
+  <img src="badges/listed-dark.svg" alt="AIModels" width="139" height="38">
 </p>
 
 ```md
 <a href="https://aimodels.sh">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-dark.svg">
-    <img alt="Listed on aimodels.sh" src="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-light.svg" width="139" height="38">
+    <img alt="AIModels" src="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-light.svg" width="139" height="38">
   </picture>
 </a>
 ```

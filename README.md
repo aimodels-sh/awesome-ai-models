@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aimodels.sh"><img src="badges/listed-light.svg" alt="aimodels.sh" width="139" height="38"></a>
+  <a href="https://aimodels.sh"><img src="badges/listed-light.svg" alt="AIModels" width="139" height="38"></a>
 </p>
 
 <h1 align="center">Awesome AI Models</h1>
@@ -128,9 +128,9 @@ This list currently includes **35 AI models** (10 open-weight), mirroring the ca
 The **Listed on aimodels.sh** badge is optional. Adding it to your README, docs, or website lets us confirm you maintain the model, and listings with the badge are prioritised for **Verified status** and **fast-track review**.
 
 <p align="center">
-  <a href="https://aimodels.sh"><img src="badges/listed-light.svg" alt="Listed on aimodels.sh" width="139" height="38"></a>
+  <a href="https://aimodels.sh"><img src="badges/listed-light.svg" alt="AIModels" width="139" height="38"></a>
   &nbsp;&nbsp;
-  <a href="https://aimodels.sh"><img src="badges/listed-dark.svg" alt="Listed on aimodels.sh (dark)" width="139" height="38"></a>
+  <a href="https://aimodels.sh"><img src="badges/listed-dark.svg" alt="AIModels" width="139" height="38"></a>
 </p>
 
 **Markdown** (use the dark variant automatically on GitHub's dark theme):
@@ -139,7 +139,7 @@ The **Listed on aimodels.sh** badge is optional. Adding it to your README, docs,
 <a href="https://aimodels.sh">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-dark.svg">
-    <img alt="Listed on aimodels.sh" src="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-light.svg" width="139" height="38">
+    <img alt="AIModels" src="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-light.svg" width="139" height="38">
   </picture>
 </a>
 ```
@@ -148,7 +148,7 @@ The **Listed on aimodels.sh** badge is optional. Adding it to your README, docs,
 
 ```html
 <a href="https://aimodels.sh">
-  <img src="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-light.svg" alt="Listed on aimodels.sh" width="139" height="38">
+  <img src="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-light.svg" alt="AIModels" width="139" height="38">
 </a>
 ```
 
