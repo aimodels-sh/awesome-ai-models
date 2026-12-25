@@ -26,9 +26,9 @@ Thanks for helping keep this list useful. This repository is the community-maint
 
 Prefer not to open a PR? Use the [submission form](https://github.com/aimodels-sh/awesome-ai-models/issues/new?template=submit.yml) with the name, URL, category, and a one-line description. You can also submit directly on [aimodels.sh](https://aimodels.sh/submit).
 
-## Verified status and the optional badge
+## Verified status and fast-track review
 
-The **Listed on aimodels.sh** badge is optional. If you maintain a listed model and add the badge to your README, docs, or website, we can confirm ownership, and your listing is prioritised for **Verified status** and **fast-track review**.
+The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on aimodels.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
 
 <p>
   <img src="badges/listed-light.svg" alt="AIModels" width="139" height="38">
@@ -45,7 +45,7 @@ The **Listed on aimodels.sh** badge is optional. If you maintain a listed model 
 </a>
 ```
 
-After adding the badge, mention the page where it appears in your pull request or issue (or in the optional **Badge URL** field of the submission form).
+After adding the badge to your official website or docs page, mention that page in your pull request or issue (or in the **Badge URL** field of the submission form).
 
 ## Review process
 
