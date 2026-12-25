@@ -125,10 +125,14 @@ This list currently includes **35 AI models** (10 open-weight), mirroring the ca
 
 ## Get Listed & Get the Verified Badge
 
+**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can verify it and merge right away.
+
+Standard community review stays open as a secondary path: established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars, can still submit without a badge.
+
 There are two review paths:
 
-- **Standard community review** is for established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars.
-- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage models and providers, including open-weight releases with fewer than 100 GitHub stars, get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on aimodels.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+- **Verified Fast-Track** (free, with badge) is open to every submission and is the path for newer and early-stage submissions. Newer or early-stage models and providers, including open-weight releases with fewer than 100 GitHub stars, get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on aimodels.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+- **Standard community review** (secondary) is for established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars, which can submit without a badge.
 
 Only actual AI models and the official providers that serve them are listed. Model directories, aggregators that are not providers, and competing lists are declined.
 

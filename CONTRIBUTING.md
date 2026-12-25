@@ -2,6 +2,10 @@
 
 Thanks for helping keep this list useful. This repository is the community-maintained awesome list for [aimodels.sh](https://aimodels.sh).
 
+**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can verify it and merge right away.
+
+Standard community review stays open as a secondary path: established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars, can still submit without a badge.
+
 ## Scope
 
 Only actual AI models and the official providers that serve them are listed. Model directories, aggregators that are not providers, and competing lists are declined.
@@ -18,15 +22,15 @@ Only actual AI models and the official providers that serve them are listed. Mod
 
 ## Review paths
 
-There are two review paths.
+There are two review paths. Verified Fast-Track comes first.
 
 | Path | Who it is for | Review |
 | --- | --- | --- |
-| **Standard community review** | Established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars | Free, reviewed in the normal queue |
-| **Verified badge path** | Newer or early-stage models and providers, including open-weight releases with fewer than 100 GitHub stars | Fast-track review, inclusion, and Verified status on aimodels.sh |
+| **Verified Fast-Track** (free, with badge) | Any submission, including newer and early-stage models | Fast-track review, inclusion, and Verified status on aimodels.sh |
+| **Standard community review** (secondary) | Established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars | Free, reviewed in the normal queue |
 
-- **Standard community review** is for established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars. No badge is needed for this path.
-- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage models and providers, including open-weight releases with fewer than 100 GitHub stars, get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on aimodels.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+- **Verified Fast-Track (free, with badge):** Newer or early-stage models and providers, including open-weight releases with fewer than 100 GitHub stars, get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on aimodels.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+- **Standard community review (secondary)** is for established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars. No badge is needed for this path.
 
 The badge can go on any public page of your official website or docs domain.
 
@@ -48,6 +52,8 @@ The badge can go on any public page of your official website or docs domain.
 Prefer not to open a PR? Use the [submission form](https://github.com/aimodels-sh/awesome-ai-models/issues/new?template=submit.yml) with the name, URL, category, and a one-line description. You can also submit directly on [aimodels.sh](https://aimodels.sh/submit).
 
 ## Verified badge
+
+Add the badge before opening your PR to get listed for free (Verified Fast-Track). Preview:
 
 Place the monochrome **Listed on aimodels.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer. A GitHub README alone does not qualify for fast-track review or Verified status.
 
