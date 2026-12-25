@@ -6,7 +6,8 @@
 
 <p align="center">
   A curated list of AI models across text, coding, reasoning, image, video, audio, and open-weight releases,<br>
-  maintained alongside <a href="https://aimodels.sh"><strong>aimodels.sh</strong></a>, a structured directory of AI models, pricing, and latest releases.
+  maintained alongside <a href="https://aimodels.sh"><strong>aimodels.sh</strong></a>, a structured directory of AI models, pricing, and latest releases.<br>
+  Compare the frontier models behind Grok Bot, Muse, ChatGPT, Claude, and the coding agents developers rely on, such as Cursor, Claude Code, Codex, and T3 Code.
 </p>
 
 <p align="center">
