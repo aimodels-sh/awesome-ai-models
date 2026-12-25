@@ -125,7 +125,12 @@ This list currently includes **35 AI models** (10 open-weight), mirroring the ca
 
 ## Get Listed & Get the Verified Badge
 
-The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on aimodels.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
+There are two review paths:
+
+- **Standard community review** is for established major AI labs and providers, and open-weight model projects with broad adoption, meaning 100 or more GitHub stars.
+- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage models and providers, including open-weight releases with fewer than 100 GitHub stars, get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on aimodels.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+
+Only actual AI models and the official providers that serve them are listed. Model directories, aggregators that are not providers, and competing lists are declined.
 
 <p align="center">
   <a href="https://aimodels.sh"><img src="badges/listed-light.svg" alt="AIModels" width="139" height="38"></a>
@@ -152,7 +157,7 @@ The standard free submission path stays open and does not require a badge. **Fas
 </a>
 ```
 
-Replace the link with your own aimodels.sh listing URL once your model is listed. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission steps.
+Keep the badge linked to `https://aimodels.sh`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission steps.
 
 ## Contributing
 

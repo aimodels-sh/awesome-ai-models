@@ -2,12 +2,35 @@
 
 <!-- One or two sentences. For a new model, include its name and category. -->
 
+## Model details (for new entries)
+
+- Model name:
+- Official website or docs URL:
+- Category:
+- GitHub stars (if it has a public repository):
+- Review path: Standard community review / Verified badge path (fast-track review)
+- Live Verified badge URL (any public page on your official website or docs domain, such as a docs, /mcp, integrations, partners, or about page, or the footer; not a GitHub README):
+
 ## Checklist
 
 - [ ] The entry follows the format `- [Name](URL) - Description.` and sits in the right category, in alphabetical order.
 - [ ] The link is the official website, repository, or documentation and loads publicly.
 - [ ] The description is one factual sentence and does not duplicate an existing entry.
+- [ ] The entry does not add a aimodels.sh listing page link, because listing pages can return 404 until the listing is published.
+- [ ] It is an actual AI model or official model provider, not a directory or competing list.
 - [ ] Only the relevant list lines were changed (no unrelated formatting edits).
-- [ ] Fast-track review & Verified status: I added the **Listed on aimodels.sh** badge to our official website or docs page (required for fast-track review; GitHub README alone does not qualify): <!-- badge page URL -->
+- [ ] Review path: the model is from an established major AI lab or provider, or is an open-weight model project with broad adoption (100 or more GitHub stars), or it uses the Verified badge path for newer and early-stage submissions.
+- [ ] Fast-track review & Verified status: I added the **Listed on aimodels.sh** badge to a public page on our official website or docs domain, such as a docs, /mcp, integrations, partners, or about page, or the footer (required for fast-track review; a GitHub README alone does not qualify), and the live badge page URL is listed above.
 
-Thanks for contributing to the [aimodels.sh](https://aimodels.sh) awesome list!
+Verified badge snippet (keep it linked to `https://aimodels.sh`):
+
+```html
+<a href="https://aimodels.sh">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-dark.svg">
+    <img alt="AIModels" src="https://raw.githubusercontent.com/aimodels-sh/awesome-ai-models/main/badges/listed-light.svg" width="139" height="38">
+  </picture>
+</a>
+```
+
+Thanks for contributing to the [aimodels.sh](https://aimodels.sh) awesome list! Submissions are reviewed by a maintainer, and listing is not guaranteed.
