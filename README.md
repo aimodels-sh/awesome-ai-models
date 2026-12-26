@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aimodels.sh"><img src="badges/listed-light.svg" alt="AIModels" width="139" height="38"></a>
+  <a href="https://aimodels.sh"><img src="assets/logo.svg" alt="AIModels.sh logo" width="80" height="80"></a>
 </p>
 
 <h1 align="center">Awesome AI Models</h1>
