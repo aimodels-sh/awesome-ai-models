@@ -1,6 +1,6 @@
 # Contributing to Awesome aimodels.sh
 
-Thanks for helping keep this list useful. This repository is the community-maintained awesome list for [aimodels.sh](https://aimodels.sh).
+Thanks for helping keep this list useful. A pull request is the preferred way to submit a new entry. Prefer not to open a PR? Use the submission form, described below. This repository is the community-maintained awesome list for [aimodels.sh](https://aimodels.sh).
 
 **Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get a faster, free review (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can check it.
 
@@ -20,7 +20,7 @@ Only actual AI models and the official providers that serve them are listed. Mod
 
 **Submissions are reviewed by a maintainer, and listing is not guaranteed.**
 
-Approved listings also get their own page on our website, with a direct, dofollow link to your website or project page.
+Approved listings also get their own page on our website, linking to your website or project page.
 
 ## Rules for new submissions
 

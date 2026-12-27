@@ -139,7 +139,7 @@ Only actual AI models and the official providers that serve them are listed. Mod
 
 Every new submission also has to meet [these rules](CONTRIBUTING.md#rules-for-new-submissions), such as a real website on its own domain and a named person or company behind it.
 
-Approved listings also get their own page on our website, with a direct, dofollow link to your website or project page.
+Approved listings also get their own page on our website, linking to your website or project page.
 
 <p align="center">
   <a href="https://aimodels.sh"><img src="badges/listed-light.svg" alt="AIModels" width="139" height="38"></a>
@@ -170,7 +170,9 @@ Keep the badge linked to `https://aimodels.sh`. See [CONTRIBUTING.md](CONTRIBUTI
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request or use the [submission form](https://github.com/aimodels-sh/awesome-ai-models/issues/new?template=submit.yml).
+Contributions are welcome, and a pull request is the preferred way to submit. Read [CONTRIBUTING.md](CONTRIBUTING.md#add-a-model-by-pull-request), then [open a pull request](https://github.com/aimodels-sh/awesome-ai-models/compare).
+
+Prefer not to open a PR? Use the [submission form](https://github.com/aimodels-sh/awesome-ai-models/issues/new?template=submit.yml) instead.
 
 ## License
 
